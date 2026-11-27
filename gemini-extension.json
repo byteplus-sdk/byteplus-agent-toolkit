@@ -1,0 +1,6 @@
+{
+  "name": "byteplus-skills",
+  "description": "BytePlus cloud CLI operations, official documentation search, skill discovery and installation, and feedback.",
+  "version": "0.1.0",
+  "contextFileName": "GEMINI.md"
+}

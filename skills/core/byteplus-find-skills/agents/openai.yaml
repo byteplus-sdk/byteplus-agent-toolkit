@@ -1,0 +1,4 @@
+interface:
+  display_name: "BytePlus Skills Finder"
+  short_description: "List skills and fill BytePlus capability gaps"
+  default_prompt: "Use $byteplus-find-skills to list and install the best-fit skill when my current BytePlus capabilities are insufficient."

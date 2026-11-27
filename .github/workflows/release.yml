@@ -1,0 +1,61 @@
+name: Release BytePlus Agent Toolkit
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      RELEASE_TAG: ${{ github.ref_name }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Validate tag and toolkit
+        run: |
+          version="$(python3 -c 'import json; print(json.load(open("package.json"))["version"])')"
+          if [[ "$RELEASE_TAG" != "v$version" ]]; then
+            echo "Expected tag v$version, got $RELEASE_TAG" >&2
+            exit 1
+          fi
+          python3 scripts/sync_plugins.py --check
+          python3 scripts/validate_codex_plugin_layout.py
+          python3 -m unittest discover -s tests -v
+
+      - name: Build release assets
+        run: python3 scripts/build_release_bundle.py --version "${RELEASE_TAG#v}" --output-dir dist
+
+      - name: Publish GitHub Release
+        uses: softprops/action-gh-release@b4309332981a82ec1c5618f44dd2e27cc8bfbfda
+        with:
+          draft: false
+          prerelease: false
+          fail_on_unmatched_files: true
+          files: |
+            dist/manifest.json
+            dist/byteplus-skill-bundle.zip
+            dist/toolkit-manifest.json
+            dist/byteplus-agent-toolkit.zip
+            dist/install.md
+
+      - name: Verify published assets and archives
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download "$RELEASE_TAG" --dir "$RUNNER_TEMP/published"
+          for asset in dist/*; do
+            cmp "$asset" "$RUNNER_TEMP/published/${asset##*/}"
+          done
+          unzip -tq "$RUNNER_TEMP/published/byteplus-skill-bundle.zip"
+          unzip -q "$RUNNER_TEMP/published/byteplus-agent-toolkit.zip" -d "$RUNNER_TEMP/toolkit"
+          test -f "$RUNNER_TEMP/toolkit/.agents/plugins/marketplace.json"
+          test -f "$RUNNER_TEMP/toolkit/plugins/byteplus-core/skills/byteplus-find-skills/SKILL.md"

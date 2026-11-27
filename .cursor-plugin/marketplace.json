@@ -1,0 +1,16 @@
+{
+  "name": "byteplus-skills",
+  "owner": {
+    "name": "BytePlus Team"
+  },
+  "metadata": {
+    "description": "BytePlus skills for AI coding agents."
+  },
+  "plugins": [
+    {
+      "name": "byteplus-core",
+      "source": "./plugins/byteplus-core",
+      "description": "Core BytePlus skills: operate cloud resources with the bp CLI, search the official documentation, find and install skills, and share feedback."
+    }
+  ]
+}

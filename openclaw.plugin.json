@@ -1,0 +1,22 @@
+{
+  "id": "byteplus-skills",
+  "name": "BytePlus Skills",
+  "description": "BytePlus cloud CLI operations, official documentation search, skill discovery and installation, and feedback.",
+  "version": "0.1.0",
+  "activation": {
+    "onStartup": true
+  },
+  "capabilityTags": [
+    "byteplus",
+    "cloud",
+    "discovery",
+    "documentation",
+    "cli",
+    "feedback"
+  ],
+  "skills": ["./plugins/byteplus-core/skills"],
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false
+  }
+}

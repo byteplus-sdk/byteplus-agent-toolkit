@@ -1,0 +1,27 @@
+{
+  "name": "byteplus-core",
+  "displayName": "BytePlus Core",
+  "description": "Core BytePlus skills: operate cloud resources with the bp CLI, search the official documentation, find and install skills, and share feedback.",
+  "version": "0.1.0",
+  "author": {
+    "name": "BytePlus Team"
+  },
+  "homepage": "https://github.com/byteplus-sdk/byteplus-agent-toolkit",
+  "repository": "https://github.com/byteplus-sdk/byteplus-agent-toolkit",
+  "license": "MIT",
+  "keywords": [
+    "byteplus",
+    "cloud",
+    "core",
+    "cli",
+    "bp",
+    "documentation",
+    "discovery",
+    "feedback",
+    "byteplus-cli",
+    "byteplus-knowledge-search",
+    "byteplus-find-skills",
+    "byteplus-feedback"
+  ],
+  "skills": "./skills/"
+}

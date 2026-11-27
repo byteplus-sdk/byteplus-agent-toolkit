@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "marketplace": "byteplus-skills",
+  "repository": "byteplus-sdk/byteplus-agent-toolkit",
+  "plugins": [
+    {
+      "name": "byteplus-core",
+      "display_name": "BytePlus Core",
+      "domain": "核心",
+      "domain_en": "Core",
+      "category": "Coding",
+      "default": true,
+      "description": "Core BytePlus skills: operate cloud resources with the bp CLI, search the official documentation, find and install skills, and share feedback.",
+      "short_description": "Operate BytePlus with the bp CLI, search docs, find skills, share feedback",
+      "keywords": [
+        "core",
+        "cli",
+        "bp",
+        "documentation",
+        "discovery",
+        "feedback"
+      ],
+      "default_prompts": [
+        "List my BytePlus ECS instances.",
+        "Look up how billing works for this BytePlus product.",
+        "Find the BytePlus skill for my task.",
+        "Draft feedback about my experience using BytePlus skills."
+      ],
+      "skills": [
+        {
+          "name": "byteplus-cli",
+          "path": "skills/core/byteplus-cli",
+          "summary": "Manage BytePlus cloud resources with the bp CLI: install it, log in, find the API, and run OpenAPI calls safely.",
+          "summary_zh": "使用 bp CLI 管理 BytePlus 云资源：安装、登录、定位 API 并安全地执行 OpenAPI 调用。",
+          "keywords": [
+            "bp",
+            "cli",
+            "openapi",
+            "login",
+            "ecs",
+            "vpc",
+            "eip",
+            "security group",
+            "vke",
+            "alb",
+            "clb",
+            "load balancer",
+            "nat gateway",
+            "rds",
+            "mysql",
+            "postgresql",
+            "redis",
+            "mongodb",
+            "kafka",
+            "rabbitmq",
+            "cr",
+            "container registry",
+            "ebs",
+            "iam",
+            "kms",
+            "cloud monitor",
+            "prometheus"
+          ]
+        },
+        {
+          "name": "byteplus-knowledge-search",
+          "path": "skills/core/byteplus-knowledge-search",
+          "summary": "Find and read official BytePlus documentation on docs.byteplus.com and cite the pages used.",
+          "summary_zh": "在 docs.byteplus.com 查找并阅读 BytePlus 官方文档，回答时注明出处。",
+          "keywords": [
+            "docs",
+            "documentation",
+            "concepts",
+            "billing",
+            "limits",
+            "best practices",
+            "api reference"
+          ]
+        },
+        {
+          "name": "byteplus-find-skills",
+          "path": "skills/core/byteplus-find-skills",
+          "summary": "List the BytePlus skills in this toolkit, install the ones a task needs, and check what is installed.",
+          "summary_zh": "列出本工具包中的 BytePlus 技能，安装任务所需的技能，并检查安装状态。",
+          "keywords": [
+            "find",
+            "discover",
+            "install",
+            "status",
+            "plugin",
+            "skill"
+          ]
+        },
+        {
+          "name": "byteplus-feedback",
+          "path": "skills/core/byteplus-feedback",
+          "summary": "Draft and, with the user's approval, submit redacted feedback on skill problems, missing capabilities, scenarios, and successful workflows, without blocking the main task.",
+          "summary_zh": "整理脱敏的使用反馈（问题、能力需求、场景和成功实践），经用户确认后提交，始终不阻塞主任务。",
+          "keywords": [
+            "feedback",
+            "issue",
+            "bug report",
+            "feature request",
+            "scenario",
+            "success story",
+            "community"
+          ]
+        }
+      ]
+    }
+  ]
+}

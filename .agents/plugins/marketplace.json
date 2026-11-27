@@ -1,0 +1,20 @@
+{
+  "name": "byteplus-skills",
+  "interface": {
+    "displayName": "BytePlus Skills"
+  },
+  "plugins": [
+    {
+      "name": "byteplus-core",
+      "source": {
+        "source": "local",
+        "path": "./plugins/byteplus-core"
+      },
+      "policy": {
+        "installation": "INSTALLED_BY_DEFAULT",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Coding"
+    }
+  ]
+}

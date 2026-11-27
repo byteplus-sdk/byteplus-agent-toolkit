@@ -1,0 +1,4 @@
+interface:
+  display_name: "BytePlus Feedback"
+  short_description: "Share real Agent cloud scenarios and skill feedback"
+  default_prompt: "Use $byteplus-feedback to draft feedback about my BytePlus Agent experience for review before publishing."
