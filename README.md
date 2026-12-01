@@ -139,14 +139,14 @@ video tasks.
 
 ### How each host supplies the key
 
-| Host | Plugin registers the server | How the key is supplied | Tested |
-|---|---|---|---|
-| Claude Code | Yes | `ARK_API_KEY` environment variable | Yes |
-| Codex | Yes | `ARK_API_KEY` environment variable | Yes |
-| Cursor | Yes | Plugin variable `ARK_API_KEY`, entered when you configure the plugin | No |
-| OpenCode | No, add it manually | `ARK_API_KEY` environment variable (`{env:ARK_API_KEY}`) | Yes |
-| Pi | No, add it manually | `ARK_API_KEY` environment variable (`${ARK_API_KEY}`) | Yes |
-| Antigravity CLI (`agy`) | No, add it manually | The real key written in plain text into `~/.gemini/config/mcp_config.json`. `agy` does not read environment variables in headers. | Yes |
+| Host | Plugin registers the server | How the key is supplied |
+|---|---|---|
+| Claude Code | Yes | `ARK_API_KEY` environment variable |
+| Codex | Yes | `ARK_API_KEY` environment variable |
+| Cursor | Yes | Plugin variable `ARK_API_KEY`, entered when you configure the plugin |
+| OpenCode | No, add it manually | `ARK_API_KEY` environment variable (`{env:ARK_API_KEY}`) |
+| Pi | No, add it manually | `ARK_API_KEY` environment variable (`${ARK_API_KEY}`) |
+| Antigravity CLI (`agy`) | No, add it manually | The real key written in plain text into `~/.gemini/config/mcp_config.json`. `agy` does not read environment variables in headers. |
 
 ### Add the MCP server manually
 

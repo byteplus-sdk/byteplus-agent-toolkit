@@ -131,14 +131,14 @@ Agent Plan 模型，生成图片，用文字、首尾帧或参考图片/视频/�
 
 ### 各宿主如何提供 Key
 
-| 宿主 | 安装插件是否自动注册 | Key 的提供方式 | 是否实测 |
-|---|---|---|---|
-| Claude Code | 是 | 环境变量 `ARK_API_KEY` | 是 |
-| Codex | 是 | 环境变量 `ARK_API_KEY` | 是 |
-| Cursor | 是 | 插件变量 `ARK_API_KEY`，配置插件时填写 | 否 |
-| OpenCode | 否，需手动添加 | 环境变量 `ARK_API_KEY`（`{env:ARK_API_KEY}`） | 是 |
-| Pi | 否，需手动添加 | 环境变量 `ARK_API_KEY`（`${ARK_API_KEY}`） | 是 |
-| Antigravity CLI（`agy`） | 否，需手动添加 | 把真实 Key 以明文写入 `~/.gemini/config/mcp_config.json`。`agy` 不读取请求头中的环境变量。 | 是 |
+| 宿主 | 安装插件是否自动注册 | Key 的提供方式 |
+|---|---|---|
+| Claude Code | 是 | 环境变量 `ARK_API_KEY` |
+| Codex | 是 | 环境变量 `ARK_API_KEY` |
+| Cursor | 是 | 插件变量 `ARK_API_KEY`，配置插件时填写 |
+| OpenCode | 否，需手动添加 | 环境变量 `ARK_API_KEY`（`{env:ARK_API_KEY}`） |
+| Pi | 否，需手动添加 | 环境变量 `ARK_API_KEY`（`${ARK_API_KEY}`） |
+| Antigravity CLI（`agy`） | 否，需手动添加 | 把真实 Key 以明文写入 `~/.gemini/config/mcp_config.json`。`agy` 不读取请求头中的环境变量。 |
 
 ### 手动添加 MCP 服务
 
