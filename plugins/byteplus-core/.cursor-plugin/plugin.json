@@ -2,7 +2,7 @@
   "name": "byteplus-core",
   "displayName": "BytePlus Core",
   "description": "Core BytePlus skills: operate cloud resources with the bp CLI, search the official documentation, find and install skills, and share feedback.",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "author": {
     "name": "BytePlus Team"
   },
@@ -23,5 +23,19 @@
     "byteplus-find-skills",
     "byteplus-feedback"
   ],
-  "skills": "./skills/"
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "variables": {
+    "type": "object",
+    "properties": {
+      "ARK_API_KEY": {
+        "type": "string",
+        "title": "BytePlus ModelArk Agent Plan API key",
+        "description": "Sent in the X-Api-Key header to the byteplus-ark MCP server."
+      }
+    },
+    "required": [
+      "ARK_API_KEY"
+    ]
+  }
 }

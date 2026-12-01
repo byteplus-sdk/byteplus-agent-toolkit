@@ -288,6 +288,7 @@ def validate_plugin_manifests(
             "Codex": (root / ".codex-plugin" / "plugin.json", "./skills/"),
             "Claude": (root / ".claude-plugin" / "plugin.json", ["./skills/"]),
             "Cursor": (root / ".cursor-plugin" / "plugin.json", "./skills/"),
+            "Antigravity": (root / ".antigravity-plugin" / "plugin.json", ["./skills"]),
         }
         for label, (path, skills_value) in manifests.items():
             manifest = load_json(path)
@@ -357,6 +358,7 @@ def validate_installation_docs(core_skills: set[str]) -> None:
         "/byteplus-core:byteplus-find-skills",
         "/add-plugin byteplus-core@https://github.com/byteplus-sdk/byteplus-agent-toolkit",
         "gemini skills list",
+        "agy plugin install https://github.com/byteplus-sdk/byteplus-agent-toolkit/tree/main/plugins/byteplus-core",
     )
     for path, quick_anchor in readmes:
         try:
@@ -396,8 +398,26 @@ def validate_installation_docs(core_skills: set[str]) -> None:
                 error(f"{relative(opencode_doc)} is missing: {expected}")
 
 
+def mcp_server_names(plugin_names: set[str]) -> set[str]:
+    """Names of the MCP servers declared in each plugin's .mcp.json."""
+    names: set[str] = set()
+    for plugin in plugin_names:
+        config = REPO_ROOT / "plugins" / plugin / ".mcp.json"
+        if not config.is_file():
+            continue
+        servers = (load_json(config) or {}).get("mcpServers")
+        if not isinstance(servers, dict):
+            # sync_plugins.py --check reports the malformed file in detail.
+            error(f"{relative(config)} mcpServers must be an object")
+            continue
+        names.update(servers)
+    return names
+
+
 def validate_hardcoded_lists(skill_names: set[str], plugin_names: set[str]) -> None:
-    allowed = skill_names | plugin_names | {"byteplus-skills"}
+    allowed = (
+        skill_names | plugin_names | mcp_server_names(plugin_names) | {"byteplus-skills"}
+    )
     token_re = re.compile(r"`(byteplus-[a-z0-9-]+)`")
     for path in LIST_FILES:
         try:

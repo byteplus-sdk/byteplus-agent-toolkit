@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "byteplus-ark": {
+      "type": "http",
+      "url": "https://ark.mcp.byteplusbiz.com/mcp",
+      "headers": {
+        "X-Api-Key": "${ARK_API_KEY}"
+      }
+    }
+  }
+}

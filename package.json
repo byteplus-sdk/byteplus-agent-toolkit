@@ -1,6 +1,6 @@
 {
   "name": "byteplus-skills",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "type": "module",
   "scripts": {
     "sync-plugins": "python3 scripts/sync_plugins.py",

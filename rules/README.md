@@ -1,6 +1,6 @@
 # Rules
 
-大多数 AI coding agent 支持项目级规则文件，Agent 在每次会话中都会遵循其中的指令。[`byteplus-agent-rules.md`](./byteplus-agent-rules.md) 是推荐的 BytePlus 通用规则：优先使用已安装的 `byteplus-*` skill、按证据确定账号与地域、核实 API 细节而不猜测、优先沿用 IaC，并按证据报告完成程度。资源变更和凭证使用约定见 `byteplus-cli`。
+大多数 AI coding agent 支持项目级规则文件，Agent 在每次会话中都会遵循其中的指令。[`byteplus-agent-rules.md`](./byteplus-agent-rules.md) 是推荐的 BytePlus 通用规则：优先使用已安装的 `byteplus-*` skill、生成图片和视频时使用 `byteplus-ark` MCP、按证据确定账号与地域、核实 API 细节而不猜测、优先沿用 IaC，并按证据报告完成程度。资源变更和凭证使用约定见 `byteplus-cli`。
 
 安装插件或 skill 不会自动启用这些规则，需要把规则内容加入项目的规则文件。
 
@@ -11,9 +11,10 @@
 | Claude Code | `CLAUDE.md` | 项目根目录 |
 | Codex | `AGENTS.md` | 项目根目录 |
 | Cursor | `.cursor/rules/*.mdc` | `.cursor/rules/` 目录 |
+| Antigravity CLI（`agy`） | `GEMINI.md` 或 `AGENTS.md` | 项目根目录 |
 | Gemini CLI | `GEMINI.md` | 项目根目录 |
 
-- Claude Code、Codex、Gemini CLI：把规则内容追加到已有的 `CLAUDE.md` / `AGENTS.md` / `GEMINI.md`，没有则在项目根目录新建。
+- Claude Code、Codex、Antigravity CLI、Gemini CLI：把规则内容追加到已有的 `CLAUDE.md` / `AGENTS.md` / `GEMINI.md`，没有则在项目根目录新建。
 - Cursor：新建 `.cursor/rules/byteplus.mdc`，在文件头加 `alwaysApply: true` 的 frontmatter，再粘贴规则内容。
 
 追加到已有文件时，保留原内容，并用固定标记包裹规则，便于以后只替换标记之间的部分来更新：

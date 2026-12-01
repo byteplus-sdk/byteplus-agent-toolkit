@@ -1,13 +1,21 @@
 # byteplus-agent-toolkit
 
 A skill marketplace maintained by the BytePlus team. It gives AI coding agents the skills to work
-with BytePlus cloud resources through the BytePlus CLI (`bp`). It ships the four skills in the core plugin.
+with BytePlus cloud resources through the BytePlus CLI (`bp`). It ships the four skills in the core plugin,
+which also bundles a remote MCP server for BytePlus ModelArk image and video generation.
 
 ## Repository layout
 
 - `skills/core/`: the only skill sources. Allowed skills: `byteplus-cli`,
   `byteplus-knowledge-search`, `byteplus-find-skills`, and `byteplus-feedback`.
 - `plugins/byteplus-core/`: the default core plugin. Its `skills/` directory is a generated copy.
+- `plugins/byteplus-core/.mcp.json`: the hand-written remote MCP server (`byteplus-ark`), read by
+  Claude Code and Cursor. Use only `type`, `url`, and `headers`, with `${NAME}` placeholders for
+  secrets; declare each placeholder in `MCP_VARIABLES` in `scripts/sync_plugins.py`. The sync
+  generates `.codex-plugin/mcp.json` from it and the `mcpServers` and `variables` manifest fields.
+  The generated `.antigravity-plugin/plugin.json` lists only the skills, because Antigravity CLI
+  (`agy`) sends `${NAME}` header values literally.
+- `docs/mcp/`: the MCP tool reference (English and Chinese).
 - `skills/core/byteplus-find-skills/references/catalog.json`: the single catalog. Plugin
   manifests, marketplace entries, and the skill lists in the documentation are generated from it.
 - `scripts/sync_plugins.py`: generates the copies, manifests, marketplaces, and documentation lists.

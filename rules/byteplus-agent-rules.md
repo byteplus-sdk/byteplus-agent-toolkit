@@ -12,6 +12,17 @@
   and install skills from the catalog. For conceptual
   questions, use `byteplus-knowledge-search` without requiring login or tool
   installation. Do not invent skills or commands that are not loaded.
+- For BytePlus ModelArk image or video generation, prefer the `byteplus-ark`
+  MCP server when it is connected. The `byteplus-core` plugin registers it in
+  Claude Code, Codex, and Cursor; other hosts, such as OpenCode, Pi, and
+  Antigravity CLI (`agy`), need the manual setup in the toolkit README. It
+  accepts only a ModelArk Agent Plan API key, not a pay-as-you-go key, read
+  from `ARK_API_KEY`. Missing server tools in Codex, or `AuthenticationError`
+  ("The API key format is incorrect") on a call, usually mean `ARK_API_KEY` is
+  unset or is not an Agent Plan key. Tell the user which applies: the host
+  needs manual setup, or the key must be set to an Agent Plan key and a new
+  session started. If the user has no Agent Plan or cannot use the server, use
+  the ModelArk API as documented, found with `byteplus-knowledge-search`.
 - Determine the account or project, environment, region, and target resources
   from user input, project configuration, or read-only identity queries. A CLI
   default region, a resource with the same name, or a recently used profile is
