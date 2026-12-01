@@ -1,6 +1,6 @@
 {
   "name": "byteplus-core",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Core BytePlus skills: operate cloud resources with the bp CLI, search the official documentation, find and install skills, and share feedback.",
   "author": {
     "name": "BytePlus Team",
@@ -44,5 +44,6 @@
     "websiteURL": "https://github.com/byteplus-sdk/byteplus-agent-toolkit",
     "privacyPolicyURL": "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement",
     "termsOfServiceURL": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service"
-  }
+  },
+  "mcpServers": "./.codex-plugin/mcp.json"
 }
