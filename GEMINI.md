@@ -10,6 +10,10 @@ Core skills:
 - `byteplus-knowledge-search` — Find and read official BytePlus documentation on docs.byteplus.com and cite the pages used.
 - `byteplus-find-skills` — List the BytePlus skills in this toolkit, install the ones a task needs, and check what is installed.
 - `byteplus-feedback` — Draft and, with the user's approval, submit redacted feedback on skill problems, missing capabilities, scenarios, and successful workflows, without blocking the main task.
+
+Optional catalogued skills:
+
+- `byteplus-messaging` — `byteplus-messaging`; Draft international SMS and WhatsApp templates, submit confirmed SMS sends and scheduled batches, and check delivery. WhatsApp sending is excluded.
 <!-- END GENERATED: skill-catalog -->
 
 When an active BytePlus task exceeds the capabilities of the currently loaded or installed skills,

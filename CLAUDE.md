@@ -6,7 +6,7 @@ which also bundles a remote MCP server for BytePlus ModelArk image and video gen
 
 ## Repository layout
 
-- `skills/core/`: the only skill sources. Allowed skills: `byteplus-cli`,
+- `skills/core/`: the core skill sources. Allowed skills: `byteplus-cli`,
   `byteplus-knowledge-search`, `byteplus-find-skills`, and `byteplus-feedback`.
 - `plugins/byteplus-core/`: the default core plugin. Its `skills/` directory is a generated copy.
 - `plugins/byteplus-core/.mcp.json`: the hand-written remote MCP server (`byteplus-ark`), read by
@@ -24,9 +24,9 @@ which also bundles a remote MCP server for BytePlus ModelArk image and video gen
 - `docs/install.md`: host-specific installation guide published with each release.
 - `docs/porting-status.md`: what has and has not been validated on BytePlus.
 
-There are no optional product-domain plugins, no `skills/specialized/` copies, and no telemetry
-hooks yet. The sync script and the tests already support optional plugins; add one by creating
-`plugins/byteplus-<domain>/skills/byteplus-<name>/` and listing it in the catalog.
+Optional skills such as `byteplus-messaging` are maintained in
+`plugins/byteplus-<domain>/skills/byteplus-<name>/` and listed in the catalog. The sync script
+generates `skills/specialized/<domain>/<skill>/` copies. Edit only the plugin sources.
 
 ## Rules for changes
 

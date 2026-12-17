@@ -107,6 +107,50 @@
           ]
         }
       ]
+    },
+    {
+      "name": "byteplus-messaging",
+      "display_name": "BytePlus Messaging",
+      "domain": "通信服务",
+      "domain_en": "Communications",
+      "default": false,
+      "description": "Prepare international SMS campaigns, manage SMS and WhatsApp templates, confirm SMS sends, and check delivery using BytePlus Messaging.",
+      "short_description": "Prepare SMS campaigns, manage templates and track delivery",
+      "keywords": [
+        "Messaging",
+        "SMS",
+        "WhatsApp",
+        "templates",
+        "delivery reports",
+        "国际短信"
+      ],
+      "default_prompts": [
+        "Help me draft my first international SMS.",
+        "Prepare a WhatsApp template for review.",
+        "Check the delivery results of my last SMS campaign."
+      ],
+      "skills": [
+        {
+          "name": "byteplus-messaging",
+          "path": "plugins/byteplus-messaging/skills/byteplus-messaging",
+          "summary": "Draft international SMS and WhatsApp templates, submit confirmed SMS sends and scheduled batches, and check delivery. WhatsApp sending is excluded.",
+          "summary_zh": "准备国际短信和 WhatsApp 模板，申请模板，确认后发送单条或定时群发短信，查询送达结果。暂不发送 WhatsApp 消息。",
+          "keywords": [
+            "BytePlus Messaging",
+            "international SMS",
+            "WhatsApp Business",
+            "WABA",
+            "SMS campaign",
+            "Sender ID",
+            "message templates",
+            "delivery reports",
+            "国际短信",
+            "群发",
+            "消息模板",
+            "回执"
+          ]
+        }
+      ]
     }
   ]
 }

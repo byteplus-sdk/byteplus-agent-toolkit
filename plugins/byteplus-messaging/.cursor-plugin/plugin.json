@@ -1,0 +1,24 @@
+{
+  "name": "byteplus-messaging",
+  "displayName": "BytePlus Messaging",
+  "description": "Prepare international SMS campaigns, manage SMS and WhatsApp templates, confirm SMS sends, and check delivery using BytePlus Messaging.",
+  "version": "0.2.0",
+  "author": {
+    "name": "BytePlus Team"
+  },
+  "homepage": "https://github.com/byteplus-sdk/byteplus-agent-toolkit",
+  "repository": "https://github.com/byteplus-sdk/byteplus-agent-toolkit",
+  "license": "MIT",
+  "keywords": [
+    "byteplus",
+    "cloud",
+    "Messaging",
+    "SMS",
+    "WhatsApp",
+    "templates",
+    "delivery reports",
+    "国际短信",
+    "byteplus-messaging"
+  ],
+  "skills": "./skills/"
+}
