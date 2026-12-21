@@ -2,7 +2,7 @@
   "name": "byteplus-messaging",
   "displayName": "BytePlus Messaging",
   "description": "Prepare international SMS campaigns, manage SMS and WhatsApp templates, confirm SMS sends, and check delivery using BytePlus Messaging.",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "author": {
     "name": "BytePlus Team"
   },

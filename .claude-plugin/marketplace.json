@@ -11,7 +11,7 @@
       "name": "byteplus-core",
       "source": "./plugins/byteplus-core",
       "description": "Core BytePlus skills: operate cloud resources with the bp CLI, search the official documentation, find and install skills, and share feedback.",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "author": {
         "name": "BytePlus Team"
       },
@@ -38,7 +38,7 @@
       "name": "byteplus-messaging",
       "source": "./plugins/byteplus-messaging",
       "description": "Prepare international SMS campaigns, manage SMS and WhatsApp templates, confirm SMS sends, and check delivery using BytePlus Messaging.",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "author": {
         "name": "BytePlus Team"
       },

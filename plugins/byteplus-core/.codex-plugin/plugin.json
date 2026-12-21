@@ -1,6 +1,6 @@
 {
   "name": "byteplus-core",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Core BytePlus skills: operate cloud resources with the bp CLI, search the official documentation, find and install skills, and share feedback.",
   "author": {
     "name": "BytePlus Team",

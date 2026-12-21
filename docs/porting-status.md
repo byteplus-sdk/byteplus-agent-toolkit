@@ -1,6 +1,6 @@
 # BytePlus toolkit release notes
 
-## BytePlus Messaging (unreleased)
+## Version 0.3.0
 
 The optional `byteplus-messaging` skill supports international SMS and WhatsApp templates.
 It uses `bp` for device login and the BytePlus Python SDK for requests. It does not add an
@@ -119,7 +119,7 @@ browser authorization remains untested here.
 
 ## Publishing
 
-Push a tag that matches the version in `package.json`, such as `v0.2.0`. The GitHub Actions
+Push a tag that matches the version in `package.json`, such as `v0.3.0`. The GitHub Actions
 workflow validates the catalog and tests, builds the five assets, and attaches them to a
 stable GitHub Release. It downloads the published assets, compares them with the build, and
 checks the archives and marketplace layout. The repository must allow Actions and grant its automatic
