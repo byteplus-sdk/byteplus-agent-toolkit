@@ -12,9 +12,11 @@ BytePlus 核心插件提供四个 skill，用于调用 BytePlus API、检索官�
 | Plugin | 产品分类 | Skills | 默认安装 |
 | --- | --- | --- | --- |
 | `byteplus-core` | 核心 | `byteplus-cli`、`byteplus-knowledge-search`、`byteplus-find-skills`、`byteplus-feedback` | 是 |
+| `byteplus-messaging` | 通信服务 | `byteplus-messaging` | 否 |
 <!-- END GENERATED: plugin-catalog -->
 
-核心插件的 marketplace 策略为 `INSTALLED_BY_DEFAULT`。
+核心插件的 marketplace 策略为 `INSTALLED_BY_DEFAULT`。需要国际短信和 WhatsApp 模板时，可让
+`byteplus-find-skills` 按需安装 `byteplus-messaging`。准备草稿无需登录，查询账号或提交操作前请参考[认证与依赖](./plugins/byteplus-messaging/skills/byteplus-messaging/references/auth.md)。
 
 ## Skills
 
@@ -25,6 +27,7 @@ BytePlus 核心插件提供四个 skill，用于调用 BytePlus API、检索官�
 | [`byteplus-knowledge-search`](./skills/core/byteplus-knowledge-search/SKILL.md) | `byteplus-core` | 在 docs.byteplus.com 查找并阅读 BytePlus 官方文档，回答时注明出处。 |
 | [`byteplus-find-skills`](./skills/core/byteplus-find-skills/SKILL.md) | `byteplus-core` | 列出本工具包中的 BytePlus 技能，安装任务所需的技能，并检查安装状态。 |
 | [`byteplus-feedback`](./skills/core/byteplus-feedback/SKILL.md) | `byteplus-core` | 整理脱敏的使用反馈（问题、能力需求、场景和成功实践），经用户确认后提交，始终不阻塞主任务。 |
+| [`byteplus-messaging`](./skills/specialized/messaging/byteplus-messaging/SKILL.md) | `byteplus-messaging` | 准备国际短信和 WhatsApp 模板，申请模板，确认后发送单条或定时群发短信，查询送达结果。暂不发送 WhatsApp 消息。 |
 <!-- END GENERATED: skill-catalog -->
 
 ## 安装
@@ -210,6 +213,8 @@ env_http_headers = { "X-Api-Key" = "ARK_API_KEY" }
 ```text
 byteplus-agent-toolkit/
 ├── skills/core/                      # 核心 skill 源码
+├── skills/specialized/               # 可选 skill 的生成副本
+├── plugins/byteplus-messaging/       # 可选消息插件的 skill 源码
 ├── plugins/byteplus-core/            # 核心 plugin，skills/ 为生成副本
 ├── scripts/                          # 同步、校验与打包脚本
 ├── docs/                             # 安装手册、版本说明与 MCP 工具说明

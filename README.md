@@ -12,9 +12,12 @@ The BytePlus core plugin gives coding agents four skills for working with BytePl
 | Plugin | Product domain | Skills | Default |
 | --- | --- | --- | --- |
 | `byteplus-core` | Core | `byteplus-cli`, `byteplus-knowledge-search`, `byteplus-find-skills`, `byteplus-feedback` | Yes |
+| `byteplus-messaging` | Communications | `byteplus-messaging` | No |
 <!-- END GENERATED: plugin-catalog -->
 
-The core plugin uses the `INSTALLED_BY_DEFAULT` marketplace policy.
+The core plugin uses the `INSTALLED_BY_DEFAULT` marketplace policy. For international SMS and
+WhatsApp templates, ask `byteplus-find-skills` to install the optional `byteplus-messaging` skill.
+Drafts do not require an account. For live operations, see [authentication and dependencies](./plugins/byteplus-messaging/skills/byteplus-messaging/references/auth.md).
 
 ## Skills
 
@@ -25,6 +28,7 @@ The core plugin uses the `INSTALLED_BY_DEFAULT` marketplace policy.
 | [`byteplus-knowledge-search`](./skills/core/byteplus-knowledge-search/SKILL.md) | `byteplus-core` | Find and read official BytePlus documentation on docs.byteplus.com and cite the pages used. |
 | [`byteplus-find-skills`](./skills/core/byteplus-find-skills/SKILL.md) | `byteplus-core` | List the BytePlus skills in this toolkit, install the ones a task needs, and check what is installed. |
 | [`byteplus-feedback`](./skills/core/byteplus-feedback/SKILL.md) | `byteplus-core` | Draft and, with the user's approval, submit redacted feedback on skill problems, missing capabilities, scenarios, and successful workflows, without blocking the main task. |
+| [`byteplus-messaging`](./skills/specialized/messaging/byteplus-messaging/SKILL.md) | `byteplus-messaging` | Draft international SMS and WhatsApp templates, submit confirmed SMS sends and scheduled batches, and check delivery. WhatsApp sending is excluded. |
 <!-- END GENERATED: skill-catalog -->
 
 ## Install
@@ -224,6 +228,8 @@ inputs, material formats, and the typical workflow.
 ```text
 byteplus-agent-toolkit/
 ├── skills/core/                      # Core skill sources
+├── skills/specialized/               # Generated copies of optional skills
+├── plugins/byteplus-messaging/       # Optional Messaging skill source
 ├── plugins/byteplus-core/            # Core plugin; skills/ is a generated copy
 ├── scripts/                          # Sync, validation, and packaging scripts
 ├── docs/                             # Install guide, release notes, and MCP tool reference

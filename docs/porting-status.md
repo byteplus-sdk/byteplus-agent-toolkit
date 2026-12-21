@@ -1,5 +1,19 @@
 # BytePlus toolkit release notes
 
+## BytePlus Messaging (unreleased)
+
+The optional `byteplus-messaging` skill supports international SMS and WhatsApp templates.
+It uses `bp` for device login and the BytePlus Python SDK for requests. It does not add an
+MCP server. WhatsApp sending is outside the scope of the skill.
+
+The local skills CLI installed the standalone skill from this checkout. An isolated Codex
+configuration also loaded the optional plugin. Claude Code validated its manifest.
+Running `python3 -E -B scripts/messaging_cli.py runtime-info` inside the installed skill
+reported 28 configured actions at `2026-01-01`. The local `bp` 1.0.22 help lists device
+login but does not bundle the Messaging actions. These checks cover packaging only.
+Live authentication, API availability, SMS delivery and template approval were not tested
+through the toolkit.
+
 ## Version 0.2.0
 
 `byteplus-core` bundles the remote MCP server `byteplus-ark`
