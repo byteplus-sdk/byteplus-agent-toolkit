@@ -128,12 +128,12 @@ Check that all four skill names appear in the list.
 
 ## Pin a version
 
-Clone the release tag into a directory you can keep. For example, to register version 0.2.0
+Clone the release tag into a directory you can keep. For example, to register version 0.3.0
 in Codex:
 
 ```sh
-git clone --branch v0.2.0 --depth 1 https://github.com/byteplus-sdk/byteplus-agent-toolkit.git byteplus-toolkit-0.2.0
-cd byteplus-toolkit-0.2.0
+git clone --branch v0.3.0 --depth 1 https://github.com/byteplus-sdk/byteplus-agent-toolkit.git byteplus-toolkit-0.3.0
+cd byteplus-toolkit-0.3.0
 codex plugin marketplace add .
 codex plugin add byteplus-core@byteplus-skills
 codex plugin list

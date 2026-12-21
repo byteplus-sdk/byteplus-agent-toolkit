@@ -4,7 +4,7 @@
 
 The BytePlus core plugin gives coding agents four skills for working with BytePlus APIs, reading official documentation, discovering and installing skills, and drafting feedback. It also bundles a [remote MCP server](#remote-mcp) for BytePlus ModelArk image and video generation.
 
-**[Install](#install)** · [GitHub Releases](https://github.com/byteplus-sdk/byteplus-agent-toolkit/releases) · [0.2.0 release notes](./docs/porting-status.md)
+**[Install](#install)** · [GitHub Releases](https://github.com/byteplus-sdk/byteplus-agent-toolkit/releases) · [0.3.0 release notes](./docs/porting-status.md)
 
 ## Plugins
 

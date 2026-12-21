@@ -4,7 +4,7 @@
 
 BytePlus 核心插件提供四个 skill，用于调用 BytePlus API、检索官方文档、查找和安装 skill，以及起草使用反馈；还内置一个用于 BytePlus ModelArk 图片和视频生成的[远程 MCP 服务](#远程-mcp)。
 
-**[安装](#安装)** · [GitHub Releases](https://github.com/byteplus-sdk/byteplus-agent-toolkit/releases) · [0.2.0 版本说明](./docs/porting-status.md)
+**[安装](#安装)** · [GitHub Releases](https://github.com/byteplus-sdk/byteplus-agent-toolkit/releases) · [0.3.0 版本说明](./docs/porting-status.md)
 
 ## Plugins
 
